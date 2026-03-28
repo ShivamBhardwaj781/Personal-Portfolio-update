@@ -29,6 +29,7 @@ const EXPERIENCES = [
     date:"Jun 2025 – Dec 2025 · Remote · Pune",
     role:"Backend Developer Intern",
     company:"Blue PlanetInfo Solution Pvt. Ltd.",
+    link:"https://www.linkedin.com/posts/shivam-sharma-193226311_nodejs-bpis-fullstack-activity-7419465430936858624-0-y_?utm_source=share&utm_medium=member_desktop&rcm=ACoAAE87s38BApaSIyjCF-FX4YxgACFwQcw_JQg",
     accent:"#1a4a7a",
     points:[
       "Engineered and refactored <strong>15+ RESTful APIs</strong> — cut average response time from <strong>952ms → 689ms</strong> via MongoDB query optimization and indexing strategies.",
@@ -42,6 +43,7 @@ const EXPERIENCES = [
     date:"Mar 2025 – Jun 2025 · Remote",
     role:"Web Developer Intern",
     company:"GlowLogics Solutions Pvt. Ltd.",
+    link:"https://www.linkedin.com/posts/shivam-sharma-193226311_internshipcompleted-webdevelopment-glowlogicssolutions-activity-7343720371805659136-jkun?utm_source=share&utm_medium=member_desktop&rcm=ACoAAE87s38BApaSIyjCF-FX4YxgACFwQcw_JQg",
     accent:"#1a5c2e",
     points:[
       "Designed and developed <strong>responsive landing pages</strong> and company web components using React.js and Tailwind CSS, improving mobile performance scores by 30%.",
@@ -90,15 +92,37 @@ const PROJECTS = [
     linkLabel:"↗ GitHub",
   },
 ];
-
-const ACHIEVEMENTS = [
-  { ribbon:"AWARD", icon:"🏆", title:"Top Performer — RISE 1.0", desc:"Awarded for exceptional delivery and leadership as Team Lead during internship. Recognised across the entire batch." },
-  { ribbon:"SKILL", icon:"🧩", title:"300+ DSA Problems",         desc:"Strong algorithmic thinking across LeetCode, HackerRank and other competitive programming platforms." },
-  { ribbon:"CERT",  icon:"🤖", title:"GenAI Bootcamp",            desc:"Completed Vaibhav Sisinty's AI Bootcamp — prompt engineering, AI workflow automation, and n8n integrations." },
-  { ribbon:"OSS",   icon:"⚡", title:"Open Source Active",        desc:"Maintaining personal GitHub with documented projects, detailed READMEs, and consistent contribution history." },
+ const ACHIEVEMENTS = [
+  { 
+    ribbon: "AWARD", 
+    icon: "🏆", 
+    title: "Top Performer — RISE 1.0", 
+    desc: "Awarded for exceptional delivery and leadership as Team Lead during internship. Recognised across the entire batch."
+  },
+  { 
+    ribbon: "SKILL", 
+    icon: "🧩", 
+    title: "300+ DSA Problems", 
+    desc: "Strong algorithmic thinking across LeetCode, HackerRank and other competitive programming platforms.",
+    link: "https://leetcode.com/u/Shivamsharma750/" 
+  },
+  { 
+    ribbon: "CERT",  
+    icon: "🤖", 
+    title: "GenAI Bootcamp", 
+    desc: "Completed Vaibhav Sisinty's AI Bootcamp — prompt engineering, AI workflow automation, and n8n integrations.",
+    link: "https://www.linkedin.com/posts/shivam-sharma-193226311_ai-backenddevelopment-learningjourney-activity-7367633621542707203-vWvX?utm_source=share&utm_medium=member_desktop&rcm=ACoAAE87s38BApaSIyjCF-FX4YxgACFwQcw_JQg" 
+  },
+  { 
+    ribbon: "OSS",   
+    icon: "⚡", 
+    title: "Open Source Active", 
+    desc: "Maintaining personal GitHub with documented projects, detailed READMEs, and consistent contribution history.",
+    link: "https://github.com/Aiden781Xx" // Or a LinkedIn post about your OS work
+  },
 ];
 
-const RESUME = "https://drive.google.com/file/d/1ilK5Pqrh4iOf0Uzxbc0LGa_N4hSDR2ir/view?usp=sharing";
+const RESUME = "https://drive.google.com/file/d/1hXFjLmU5TdfBl_X_M5TEUiUJ4vUJBW58/view?usp=sharing";
 
 /* ─────────────────────── GLOBAL CSS ────────────────────────── */
 const G = `
