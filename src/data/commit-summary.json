@@ -1,0 +1,183 @@
+{
+ "generated": "2026-11-27",
+ "projects": {
+  "medivaulta": {
+   "repos": [
+    "medivaulta.com",
+    "Medivaulta ERP"
+   ],
+   "total": 10,
+   "unlisted": 1,
+   "add": 125863,
+   "del": 95235,
+   "first": "2026-06-30",
+   "last": "2026-11-27",
+   "latest": {
+    "sha": "704fc0b",
+    "date": "2026-11-27",
+    "repo": "medivaulta.com",
+    "kind": "ui",
+    "scope": "",
+    "text": "Redesign site and add visiting doctors as an audience",
+    "files": 68,
+    "add": 5071,
+    "del": 1841
+   }
+  },
+  "nikat-qr": {
+   "repos": [
+    "urbanweb.host"
+   ],
+   "total": 4,
+   "unlisted": 0,
+   "add": 3692,
+   "del": 710,
+   "first": "2026-11-12",
+   "last": "2026-11-26",
+   "latest": {
+    "sha": "6908111",
+    "date": "2026-11-26",
+    "repo": "urbanweb.host",
+    "kind": "ui",
+    "scope": "",
+    "text": "Products page: remove product numbering, enlarge names, add hover effects",
+    "files": 9,
+    "add": 95,
+    "del": 70
+   }
+  },
+  "deskpanda": {
+   "repos": [
+    "urbanweb.host",
+    "DeskPanda task manager"
+   ],
+   "total": 5,
+   "unlisted": 0,
+   "add": 4318,
+   "del": 669,
+   "first": "2026-06-22",
+   "last": "2026-11-26",
+   "latest": {
+    "sha": "6908111",
+    "date": "2026-11-26",
+    "repo": "urbanweb.host",
+    "kind": "ui",
+    "scope": "",
+    "text": "Products page: remove product numbering, enlarge names, add hover effects",
+    "files": 9,
+    "add": 95,
+    "del": 70
+   }
+  },
+  "discountfeast": {
+   "repos": [
+    "DiscountFeast"
+   ],
+   "total": 4,
+   "unlisted": 0,
+   "add": 3395,
+   "del": 1628,
+   "first": "2026-11-20",
+   "last": "2026-11-21",
+   "latest": {
+    "sha": "77c4da3",
+    "date": "2026-11-21",
+    "repo": "DiscountFeast",
+    "kind": "ui",
+    "scope": "home",
+    "text": "Client-approved brand logos, bundled hero banners, cPanel deploy fixes",
+    "files": 132,
+    "add": 351,
+    "del": 215
+   }
+  },
+  "urbanweb-host": {
+   "repos": [
+    "urbanweb.host"
+   ],
+   "total": 5,
+   "unlisted": 0,
+   "add": 3796,
+   "del": 739,
+   "first": "2026-11-12",
+   "last": "2026-11-26",
+   "latest": {
+    "sha": "6908111",
+    "date": "2026-11-26",
+    "repo": "urbanweb.host",
+    "kind": "ui",
+    "scope": "",
+    "text": "Products page: remove product numbering, enlarge names, add hover effects",
+    "files": 9,
+    "add": 95,
+    "del": 70
+   }
+  },
+  "internstacks": {
+   "repos": [
+    "InternStacks"
+   ],
+   "total": 56,
+   "unlisted": 1,
+   "add": 80439,
+   "del": 7994,
+   "first": "2026-09-09",
+   "last": "2026-11-04",
+   "latest": {
+    "sha": "fb0b2f2",
+    "date": "2026-11-04",
+    "repo": "InternStacks",
+    "kind": "fix",
+    "scope": "recruiting,web",
+    "text": "Run 090b98c's tests and fix what they found",
+    "files": 31,
+    "add": 325,
+    "del": 91
+   }
+  },
+  "mechelephant": {
+   "repos": [
+    "MechElephant"
+   ],
+   "total": 49,
+   "unlisted": 0,
+   "add": 73076,
+   "del": 41685,
+   "first": "2026-02-11",
+   "last": "2026-10-22",
+   "latest": {
+    "sha": "d5d9826",
+    "date": "2026-10-22",
+    "repo": "MechElephant",
+    "kind": "fix",
+    "scope": "",
+    "text": "Lead refund action, lead expiry, rejection reason and chat presence",
+    "files": 10,
+    "add": 323,
+    "del": 36
+   }
+  },
+  "chairoll": {
+   "repos": [
+    "ChaiRoll"
+   ],
+   "total": 18,
+   "unlisted": 0,
+   "add": 20972,
+   "del": 16360,
+   "first": "2026-08-11",
+   "last": "2026-08-13",
+   "latest": {
+    "sha": "a1b99dd",
+    "date": "2026-08-13",
+    "repo": "ChaiRoll",
+    "kind": "ui",
+    "scope": "",
+    "text": "Update vendor availability, delivery options, and subscription UI",
+    "files": 2,
+    "add": 107,
+    "del": 63
+   }
+  }
+ }
+}
